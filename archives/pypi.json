@@ -9640,6 +9640,11 @@
         "downloads": 453
     },
     {
+        "category": "with_mirrors",
+        "date": "2026-12-16",
+        "downloads": 165
+    },
+    {
         "category": "without_mirrors",
         "date": "2021-09-02",
         "downloads": 53
@@ -19253,5 +19258,10 @@
         "category": "without_mirrors",
         "date": "2026-12-15",
         "downloads": 394
+    },
+    {
+        "category": "without_mirrors",
+        "date": "2026-12-16",
+        "downloads": 121
     }
 ]
